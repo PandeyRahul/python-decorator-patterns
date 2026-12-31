@@ -1,0 +1,42 @@
+=== p1_wraps.py
+wrapper | None
+calculate_total | Add two numbers.
+=== p1b_typed.py
+calling calculate_total
+5
+=== p2_timer.py
+slow_square took 200.2 ms
+49
+=== p3_retry.py
+attempt 1 failed (timeout), retrying in 0.1s
+attempt 2 failed (timeout), retrying in 0.2s
+ok
+=== p4b_nocache.py
+2178309
+220 ms
+=== p4_cache.py
+23416728348467685
+0.08 ms
+CacheInfo(hits=78, misses=81, maxsize=128, currsize=81)
+=== p5_validate.py
+paid 500 INR
+ValueError: amount=-20: must be positive
+ValueError: currency='JPY': unsupported currency
+=== p6_registry.py
+['greet', 'shout']
+Hello, Rahul!
+HEY RAHUL!
+=== p7_async.py
+fetch_user (async) took 151 ms
+parse took 0 ms
+42
+=== p8_stacking.py
+enter A
+enter B
+enter C
+  work()
+exit  C
+exit  B
+exit  A
+=== p9_class_stateful.py
+ping was called 3 times
